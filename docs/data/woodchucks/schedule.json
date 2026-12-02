@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-01T07:31:28.867015+00:00",
+  "last_updated": "2026-12-02T08:23:21.698327+00:00",
   "total_games": 67,
   "games": [
     {
@@ -291,7 +291,7 @@
       "home": true,
       "opponent": "Thunder Bay Border Cats",
       "opponent_abbr": "TB",
-      "opponent_logo": "https://assets.northwoodsleague.com/scorebook/images/teams/5757logocaptb.png",
+      "opponent_logo": "https://assets.northwoodsleague.com/scorebook/images/teams/57-ThunderBayBorderCats-1796152013.png",
       "location": "Athletic Park",
       "status_code": 2,
       "status": "Final/9",
@@ -311,7 +311,7 @@
       "home": true,
       "opponent": "Thunder Bay Border Cats",
       "opponent_abbr": "TB",
-      "opponent_logo": "https://assets.northwoodsleague.com/scorebook/images/teams/5757logocaptb.png",
+      "opponent_logo": "https://assets.northwoodsleague.com/scorebook/images/teams/57-ThunderBayBorderCats-1796152013.png",
       "location": "Athletic Park",
       "status_code": 4,
       "status": "Final/8",
